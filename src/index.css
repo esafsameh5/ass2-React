@@ -1,0 +1,71 @@
+@import url("https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Nunito:wght@400;600;700;800;900&family=Pacifico&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #0f172a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Nunito", "Trebuchet MS", sans-serif;
+  background-color: #f2f3f5;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.recipe-paper {
+  background:
+    linear-gradient(
+      to right,
+      transparent 0,
+      transparent 2.2rem,
+      rgba(248, 113, 113, 0.35) 2.2rem,
+      rgba(248, 113, 113, 0.35) 2.3rem,
+      transparent 2.3rem
+    ),
+    repeating-linear-gradient(
+      to bottom,
+      #fffef8 0,
+      #fffef8 37px,
+      rgba(191, 219, 254, 0.85) 37px,
+      rgba(191, 219, 254, 0.85) 38px
+    );
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 12px 24px rgba(15, 23, 42, 0.12);
+}
+
+.recipe-paper-item {
+  min-height: 38px;
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 7px 0.9rem 7px 2.9rem;
+  border-bottom: 1px dashed rgba(148, 163, 184, 0.45);
+  color: #334155;
+  font-family: "Caveat", "Nunito", cursive;
+  font-size: 1.42rem;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.recipe-paper-item:last-child {
+  border-bottom: none;
+}
+
+.recipe-paper-dot {
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 9999px;
+  background-color: #f28c28;
+  flex-shrink: 0;
+}
